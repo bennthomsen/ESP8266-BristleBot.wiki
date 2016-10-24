@@ -4,9 +4,9 @@ This Wiki Provides support for using the ESP8266 BristleBot Arduino Sketches to 
 Download the latest release from [here](https://github.com/bennthomsen/ESP8266-BristleBot/releases)  
 Unzip the folder into your Arduino Sketchbook folder.
 The Sketchbook folder will either be in:  
-/Documents/Arduino/  
+  /Documents/Arduino/  
 Or if you are using the portable version in the folder where you saved the Arduino Software:  
-/arduino-1.6.10/portable/sketchbook/
+  /arduino-1.6.10/portable/sketchbook/
 
 ## Uploading HTML files
 The BristleBot Web App is served from files that are stored on the ESP8266. If you want to change or update these files the new files will need to be uploaded. To upload these static pages that make up the HTML App to the ESP8266, we use the ESP8266 Sketch Data Upload tool in the Arduino IDE. The Arduino Package provided here already has this tool installed or you can install the tool yourself from [here](https://github.com/esp8266/arduino-esp8266fs-plugin). This tool uploads all files that are in the data subdirectory of the current Arduino Sketch.  
