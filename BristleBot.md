@@ -3,9 +3,12 @@ This Wiki Provides support for using the ESP8266 BristleBot Arduino Sketches to 
 ## Adding the latest Sketches to the Arduino IDE
 Download the latest release from [here](https://github.com/bennthomsen/ESP8266-BristleBot/releases)  
 Unzip the folder into your Arduino Sketchbook folder.
-The Sketchbook folder will either be in:  
-  /Documents/Arduino/  
-Or if you are using the portable version in the folder where you saved the Arduino Software:  
+The Sketchbook folder will either be in: 
+ 
+/Documents/Arduino/ 
+ 
+Or if you are using the portable version in the folder where you saved the Arduino Software: 
+ 
   /arduino-1.6.10/portable/sketchbook/
 
 ## Uploading HTML files
