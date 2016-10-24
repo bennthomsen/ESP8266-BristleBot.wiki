@@ -8,4 +8,4 @@
 
 3. Restart the Arduino IDE
 
-4. The new sketches will be available under **File>Sketchbook>BristleBot**
+4. The new sketches will be available under '''File>Sketchbook>BristleBot'''
