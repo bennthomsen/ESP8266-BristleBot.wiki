@@ -1,5 +1,3 @@
-ESP8266-BristleBot
-
 This Wiki Provides support for the ESP8266 BristleBot firmware and using the Arduino IDE to program the 
 
 ## Uploading HTML files
