@@ -7,6 +7,8 @@ The BristleBot Web App is served from files that are stored on the ESP8266. If y
 1. Connect the ESP8266 to your computer via the USB cable  
 2. Go to Tools>ESP8266 Sketch Data Upload  
 
-![Sketch Data Upload Tool](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/DataUploadTool.png)
+![Sketch Data Upload Tool](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/DataUploadTool.png)  
+
 The upload progress will be shown in the console at the Bottom of the Arduino Sketch window. The upload process takes several minutes so be patient.  
+
 **If the upload fails check that the Serial Monitor window is closed**
