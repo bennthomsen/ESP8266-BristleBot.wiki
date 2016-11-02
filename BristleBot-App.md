@@ -17,3 +17,5 @@ This will return the main index page of the BristleBot from which you can select
 5. **Behaviour:** Lets you program the BristleBot to drive autonomously avoiding obstacles using the inputs from its proximity sensors.
 
 To communicate with the BristleBot the App opens a web socket connection between your device and the BristleBot. This Status of this connection is shown in the upper left of the App. You need to make sure it indicates "CONNECTED" before trying to send commands to the BristleBot. If it remains "UNCONNECTED", or "DISCONNECTED" for some time try refreshing the page.
+
+An offline version of the App can be accessed [here](https://bennthomsen.github.io/ESP8266-BristleBot/ESP8266_BristleBot/data/index.html), this also contains the [App Help Pages](https://bennthomsen.github.io/ESP8266-BristleBot/ESP8266_BristleBot/data/main_help.html)
