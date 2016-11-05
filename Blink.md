@@ -32,7 +32,10 @@ In computer programming writing a program that prints “hello world” to the s
 2. Open the **ESP8266_Blink** code from **File>Sketchbook>BristleBot>ESP8266_Blink**. The code should look like the code above.
 3. Before compiling make sure that the correct board is selected in the **Tools** menu as shown in the image below.
 ![Board settings](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/nodeMCU%20Arduino%20board%20settings.png)
-4. To compile the code and verify that there are no syntax errors, press the **Tick Button** in the Toolbar![Compile](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Compile.png "Verify")
+4. To compile the code and verify that there are no syntax errors, press the ![Compile](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Compile.png "Verify") **Tick Button** in the Toolbar. If there are no syntax errors in the program compilation will successfully complete and report "Done compiling".
+5. To upload the compiled program to the ESP8266 (BristleBot) first ensure that the BristleBot is connected to the computer via the USB cable. Use the **Tools>Port** menu to check that the BristleBot has been recognised by the Arduino IDE. On windows the selected port should appear as "COMX" where X is greater than 0. On MacOS as Port: "/dev/cu.SLAB_USBtoUART". If these ports do not appear you may not have installed the device driver see here for [device driver installation instructions][Install USB to UART Bridge driver].
+6. Press the ![Upload](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Upload.png "Upload") **Upload Button** to upload the code. Uploading can take up to 1 minute so be patient. Whilst uploading the blue LED near the WiFi Antenna on the NodeMCU board will flash rapidly.
+7. When uploading is finished the Red (sometimes Blue depending on NodeMCU model) LED near the USB connector will turn on for one second and then go off for two seconds as per the program instructions.
 
 Once you have successfully uploaded the program and verified that it is working correctly try to modify the code to do the following:
 1. Make the LED flash on and off more quickly
