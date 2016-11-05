@@ -16,5 +16,5 @@ This Wiki Provides support for using the ESP8266 BristleBot Arduino Sketches to 
 
 ![Tools Settings](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/nodeMCU%20Arduino%20board%20settings.png)
 
-3. Click the Upload Arrow Button to compile and upload the code to the board. The compilation and uploading may take upto a minute so be patient. The Blue LED, near the WiFi Antenna, will blink rapidly while the code is uploading to the board.
-4. If all went well the Red (or Blue depending on the board) LED near the USB connector will blink on for 1 second and off for 1 second continuously.
+4. Click the Upload Arrow Button to compile and upload the code to the board. The compilation and uploading may take upto a minute so be patient. The Blue LED, near the WiFi Antenna, will blink rapidly while the code is uploading to the board.
+5. If all went well the Red (or Blue depending on the board) LED near the USB connector will blink on for 1 second and off for 1 second continuously.
