@@ -1,8 +1,6 @@
 [[Home]]
 [[Getting Started]]
-[[Programming Exercises]]
-
-*1.[[Blink]]
-
+[[Programming Exercises]]  
+1.[[Blink]]  
 [[Using the BristleBot App]]
 [[Glossary]]
