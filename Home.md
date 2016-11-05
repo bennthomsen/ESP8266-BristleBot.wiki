@@ -12,7 +12,7 @@ This Wiki Provides support for using the ESP8266 BristleBot Arduino Sketches to 
 ##Test Installation
 1. Open the ESP8266_Blink sketch in **File>Sketchbook>**
 2. Plug the ESP8266 board into a USB port on your computer. The blue LED near the WiFi antenna should flash briefly.
-3. Check that the board settings are correct in the **tools** menu. Make sure the settings are as shown in the image below.
+3. Check that the board settings are correct in the **tools** menu. Make sure the: **Board, CPU, Flash, Upload** and **Port** settings are as shown in the image below. Note on windows the port will appear as **Port: "COMX"** where X should be greater than 0, e.g. "COM9"
 ![Tools Settings](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/nodeMCU%20Arduino%20board%20settings.png)
 3. Click the Upload Arrow Button to compile and upload the code to the board. The compilation and uploading may take upto a minute so be patient.
 4. If all went well the Red (or Blue depending on the board) LED near the USB connector will blink on for 1 second and off for 1 second continuously.
