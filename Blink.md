@@ -37,7 +37,8 @@ In computer programming writing a program that prints “hello world” to the s
 6. Press the ![Upload](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Upload.png "Upload") **Upload Button** to upload the code. Uploading can take up to 1 minute so be patient. Whilst uploading the blue LED near the WiFi Antenna on the NodeMCU board will flash rapidly.
 7. When uploading is finished the Red (sometimes Blue depending on NodeMCU model) LED near the USB connector will turn on for one second and then go off for two seconds as per the program instructions.
 
-Once you have successfully uploaded the program and verified that it is working correctly try to modify the code to do the following:  
-1. Make the LED flash on and off more quickly
+Once you have successfully uploaded the program and verified that it is working correctly try to modify the code to do the following:
+
+1. Make the LED flash on and off more quickly.
 2. Make the LED flash on for 5 second, off for 2 seconds and then back on again for 5 seconds. 
 3. Now modify the code so that the LED constantly blinks with the frequency of your choice.
