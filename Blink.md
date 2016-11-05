@@ -21,3 +21,20 @@ void loop() {
   delay(2000);                 // Wait for two seconds (to demonstrate the active low LED)
 }
 ```
+In computer programming writing a program that prints “hello world” to the screen is the standard way to test that your programming environment is correctly setup and working. Unfortunately, most microcontroller applications, such as the BristleBot, don’t have screens, however they do often have one or more LEDs. So to test our programme we will turn and LED on and off repeatedly by creating the “blink” program above.
+
+##Uploading the code
+
+1. Start the Arduino Program on your computer. This will open the Arduino Integrated Development Environment (IDE). An IDE is simply a program that brings the whole process of writing a program and getting it running on a device into one place. It provides:
+  *An **Editor**: so you can write the program
+  *A **Compiler**: to turn your human readable code into machine code that the the machine/device can execute
+  *An **Uploader**: to write the machine code to the device so that it can run your program.
+2. Open the **ESP8266_Blink** code from **File>Sketchbook>BristleBot>ESP8266_Blink**. The code should look like the code above.
+3. Before compiling make sure that the correct board is selected in the **Tools** menu as shown in the image below.
+![Board settings](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/nodeMCU%20Arduino%20board%20settings.png)
+4. To compile the code and verify that there are no syntax errors, press the **Tick Button** in the Toolbar![Compile](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Compile.png "Verify")
+
+Once you have successfully uploaded the program and verified that it is working correctly try to modify the code to do the following:
+1. Make the LED flash on and off more quickly
+2. Make the LED flash on for 5 second, off for 2 seconds and then back on again for 5 seconds. 
+3. Now modify the code so that the LED constantly blinks with the frequency of your choice.
