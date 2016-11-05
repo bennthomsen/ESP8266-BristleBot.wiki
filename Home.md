@@ -2,7 +2,7 @@ This Wiki Provides support for using the ESP8266 BristleBot Arduino Sketches to 
 
 ![Pretty BristleBot](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/PrettyBot2.jpg)
 
-This project was inspired by the ["To make a better Bristlebot"](http://www.instructables.com/id/How-to-Make-a-Better-Bristlebot/) Intractable.
+This project was inspired by the ["To make a better Bristlebot"](http://www.instructables.com/id/How-to-Make-a-Better-Bristlebot/) Instructable.
 
 BristlesBots even have their own [page on Wikipedia](https://en.wikipedia.org/wiki/Bristlebot)
 
