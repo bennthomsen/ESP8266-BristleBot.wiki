@@ -16,3 +16,6 @@ Note: if using a standard Arduino Install rather than the preconfigured package 
 
 4. Click the Upload Arrow Button to compile and upload the code to the board. The compilation and uploading may take upto a minute so be patient. The Blue LED, near the WiFi Antenna, will blink rapidly while the code is uploading to the board.
 5. If all went well the Red (or Blue depending on the board) LED near the USB connector will blink on for 1 second and off for 1 second continuously.
+
+##Further Information
+[Getting Started with Arduino](https://www.arduino.cc/en/Guide/HomePage)
