@@ -44,6 +44,6 @@ void loop() {
 ```
 ##Task
 1. Open the ESP8266_MotorControl code **File>Sketchbook>BristleBot>ESP8266_MotorControl and upload the program.
-2.Now vary the motor power to one or both of the the motor pins and observe the behaviour.
+2. Now vary the motor power to one or both of the the motor pins and observe the behaviour.
 
 Programmatically setting the motor speed at compile time is fine for testing but not very useful if we want to change the motor speed in real time or get the BristleBot to react to the environment. Next we are going to see how we can use the WiFi connection to update the system parameters and control the BristleBot remotely.
