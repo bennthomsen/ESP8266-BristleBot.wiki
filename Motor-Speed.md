@@ -8,5 +8,7 @@ To explore this concept we are first going to use it to control the brightness o
 
 ##Motor speed control
 Rather than using delays to create PWM signal for the motor control we will use the in built **analogWrite()** function which implements the same behaviour as we implemented for the LEDs. 
-Task: Now change the pin to one of the motor pins and observe the behaviour. You can even add another analogWrite command to turn on both motors.
+
+**Task:** Now change the pin to one of the motor pins and observe the behaviour. You can even add another analogWrite command to turn on both motors.
+
 Programmatically setting the motor speed at compile time is fine for testing but not very useful if we want to change the motor speed in real time or get the BristleBot to react to the environment. Now we are going to see how we can use the WiFi connection to update the system parameters and control the BristleBot remotely.
