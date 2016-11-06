@@ -28,6 +28,8 @@ The behaviours page on the BristleBot App allows you to define the next Activity
 
 ![Behaviours App](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Behaviours.png)
 
-WARNINGS: Ensure that you specify a new activity for each event for all four current activities, otherwise you might get some unexpected activity. Autonomous drive works best when the BristleBot is first optimised for straight line travel. If this is not already done go to the Actuators window to optimise this.
+In the configuration shown in this image the only event that causes the BristleBot to leave the STOPPED state is the command Event which will cause the BristleBot to move FORWARD.
 
 Each activity has a TimeOut variable associated with it. This is used to set the maximum duration for each activity. For example, you may only want the TURN LEFT activity to last for 1s before continuing straight. To achieve this operation you would set the TURN LEFT TimeOut to 1s and the Next Activity associated with the TimeOut Event to FORWARD
+
+WARNINGS: Ensure that you specify a new activity for each event for all four current activities, otherwise you might get some unexpected activity. Autonomous drive works best when the BristleBot is first optimised for straight line travel. If this is not already done go to the Actuators window to optimise this.
