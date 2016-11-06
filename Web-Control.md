@@ -1,8 +1,10 @@
 The microprocessor on the BristleBot has a WiFi radio that allows it to either connect to the internet via a WiFi router or act as an access point that you can connect your WiFi enabled device (e.g. smart phone, tablet, laptop) to. We are going to use the BristleBot as an Access Point that we can connect to in addition to acting as an access point we will run a small web server on the BristleBot so that you can access pages and control the BristleBot from your web browser.
 Before connecting to the BristleBot we need to download the code that runs the access point and web server on the BristleBot.
 
-1. Use the Arduino IDE to upload the ESP8266_BristleBot code.
-2. Once the code has uploaded go to the WiFi settings on your device and connect to the access point
+## Getting Started
+1. Use the Arduino IDE to upload the ESP8266_BristleBot code. **File>Sketchbook>BristleBot>ESP8266_BristleBot**
+2. Use the data upload tool to upload the HTML files. **Tools>ESP8266 Sketch Data Upload**. More information about this process can be found [here][Uploading HTML Files].
+2. Once the code and data files has uploaded go to the WiFi settings on your device and connect to the access point
   * SSID: BristleBot_APxxxx (where xxxx is the ID of the BristleBot which is printed on the BristleBot Shield)  
   * Password: uclbristlebot  
 3. Once connected open your web browser and type in the following IP address: http://192.168.4.1
