@@ -10,5 +10,7 @@ Before connecting to the BristleBot we need to download the code that runs the a
 3. Once connected open your web browser and type in the following IP address: http://192.168.4.1
 
 You are probably used to typing in more user friendly web addresses that look more like www.google.com, rather than the actual IP address. When you enter a web address it is first sent to a DNS (domain name server) that converts the user friendly text into the actual IP address. Our BristleBot doesn’t run a DNS so you have to type in the actual IP Address.
-Assuming you successfully connected to the BristleBot it should return a welcome page with several options. For motor control click the link to the complete control page
-Task: Human in the loop. See if you can drive your Bristle bot using the left and right motor slider controls. Explain how the BristleBot can be steered using this system.
+Assuming you successfully connected to the BristleBot it should return a welcome page with several options. For motor control click the link to the complete control page.
+
+##Task
+Human in the loop. See if you can drive your Bristle bot using the left and right motor slider controls.
