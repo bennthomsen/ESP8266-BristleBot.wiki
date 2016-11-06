@@ -3,7 +3,7 @@ Before connecting to the BristleBot we need to download the code that runs the a
 
 ## Getting Started
 1. Use the Arduino IDE to upload the ESP8266_BristleBot code. **File>Sketchbook>BristleBot>ESP8266_BristleBot**
-2. Use the data upload tool to upload the HTML files. **Tools>ESP8266 Sketch Data Upload**. More information about this process can be found [here][Uploading HTML Files].
+2. Use the data upload tool to upload the HTML files. **Tools>ESP8266 Sketch Data Upload**. More information about this process can be found [here][[Uploading HTML Files]].
 2. Once the code and data files has uploaded go to the WiFi settings on your device and connect to the access point
   * SSID: BristleBot_APxxxx (where xxxx is the ID of the BristleBot which is printed on the BristleBot Shield)  
   * Password: uclbristlebot  
