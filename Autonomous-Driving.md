@@ -1,6 +1,7 @@
 The behaviours window lets you program the behaviour of the BristleBot when it drives autonomously.
 
 The BristleBot is capable of doing four things:
+
 *stopping
 *moving forward in a straight line
 *turning left
