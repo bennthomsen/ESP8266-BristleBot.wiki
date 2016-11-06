@@ -2,10 +2,11 @@ The behaviours window lets you program the behaviour of the BristleBot when it d
 
 The BristleBot is capable of doing four things:
 
-*stopping
-*moving forward in a straight line
-*turning left
-*turning right  
+* stopping
+* moving forward in a straight line
+* turning left
+* turning right
+ 
 These are known as behaviours. The BristleBot can only carry out one of these behaviours at any given time and this is known as the Current activity or state. The current activity describes what the BristleBot is currently doing and must be one of the four behaviours labelled: STOPPED, FORWARD, TURN LEFT, and TURN RIGHT.
 
 To drive autonomously the BristleBot needs to sense the environment and respond to its sensors or other external events. The events could come from either the user e.g. a command to start driving, or from its proximity sensors e.g. the left sensor limit is set. The BristleBot is able to respond to the following events:
