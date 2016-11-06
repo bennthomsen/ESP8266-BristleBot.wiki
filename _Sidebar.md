@@ -1,7 +1,7 @@
 ###[[Home]]
 ###[[Getting Started]]
 ###[[BristleBot Hardware]]
-###[[Programming Exercises]]
+###Programming Exercises
 &nbsp;&nbsp;&nbsp;**[[Blink]]**  
 &nbsp;&nbsp;&nbsp;**[[Vibromotors]]**  
 &nbsp;&nbsp;&nbsp;**[[Motor Speed]]**    
