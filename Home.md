@@ -24,3 +24,5 @@ The first steerable BristleBot that I know of was developed by [BristleBotics](h
 [Ardunio Home page](https://www.arduino.cc/)
 
 [Arduino Programming Reference](https://www.arduino.cc/en/Reference/HomePage)
+
+![UCL ENG Logo](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Eng_logo_small.jpg)
