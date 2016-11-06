@@ -4,6 +4,8 @@ To access the App you first need to connect via WiFi to the BristleBot. The Bris
 
 Once connected to the BristleBot you can use your browser to navigate to the IP address of the BritleBot: 192.168.4.1
 
+See step by step instructions for running the BristleBot program and connecting to the web App in [[Web Control]]
+
 This will return the main index page of the BristleBot from which you can select the following options:
 
 1. **Actuators:** Lets you control the LEDs and Vibration motors
