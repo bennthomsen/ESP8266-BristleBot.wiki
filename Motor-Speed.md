@@ -15,7 +15,7 @@ analogWriteFreq(400);
 ``` cpp
 analogWrite(RIGHTMOTOR,100);
 ```
-
+###Full code listing
 ``` cpp
 //pin assignments
 #define REDLED 16
@@ -43,8 +43,8 @@ void loop() {
 }
 ```
 
-1. Open the ESP8266_MotorControl code **File>Sketchbook>BristleBot>ESP8266_MotorControl
+1. Open the ESP8266_MotorControl code **File>Sketchbook>BristleBot>ESP8266_MotorControl and upload the program.
 
-**Task:** Now change the pin to one of the motor pins and observe the behaviour. You can even add another analogWrite command to turn on both motors.
+**Task:** Now vary the motor power to one or both of the the motor pins and observe the behaviour.
 
-Programmatically setting the motor speed at compile time is fine for testing but not very useful if we want to change the motor speed in real time or get the BristleBot to react to the environment. Now we are going to see how we can use the WiFi connection to update the system parameters and control the BristleBot remotely.
+Programmatically setting the motor speed at compile time is fine for testing but not very useful if we want to change the motor speed in real time or get the BristleBot to react to the environment. Next we are going to see how we can use the WiFi connection to update the system parameters and control the BristleBot remotely.
