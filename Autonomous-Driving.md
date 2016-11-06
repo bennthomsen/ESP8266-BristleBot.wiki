@@ -24,7 +24,7 @@ To drive autonomously the BristleBot needs to sense the environment and respond 
 When one of these events occurs the BristleBot needs to know which of its four behaviours to do next. The dropdown boxes associated with each of the current activities lets you choose what to do when a particular event occurs. For example if the BristleBot is in the **FORWARD State** and the **Left Limit Event** occurs then to avoid the object that has caused the Left Limit event the best course of action would be to turn right. So you would choose the **TURN RIGHT Activity** from the dropdown box.
 
 ##Behaviours App
-The behaviours page on the BristleBot App allows you to define the next Activity and State for each current state and event. Note: the next activity and the next state are the same for the BristleBot. The App is divided into sections one for each of the four possible states. The image below shows the STOPPED and FORWARD state sections.
+The [behaviours page](https://bennthomsen.github.io/ESP8266-BristleBot/ESP8266_BristleBot/data/behaviour.html) on the [BristleBot App](https://bennthomsen.github.io/ESP8266-BristleBot/ESP8266_BristleBot/data/index.html) allows you to define the next Activity and State for each current state and event. Note: the next activity and the next state are the same for the BristleBot. The App is divided into sections one for each of the four possible states. The image below shows the STOPPED and FORWARD state sections.
 
 ![Behaviours App](https://github.com/bennthomsen/ESP8266-BristleBot/blob/master/Wiki%20Images/Behaviours.png)
 
