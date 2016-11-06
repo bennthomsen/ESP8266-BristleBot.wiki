@@ -1,6 +1,6 @@
 ###[[Home]]
 ###[[Getting Started]]
-###[[The BristleBot Hardware]]
+###[[BristleBot Hardware]]
 ###[[Programming Exercises]]
 &nbsp;&nbsp;&nbsp;**[[Blink]]**  
 &nbsp;&nbsp;&nbsp;**[[Vibromotors]]**  
