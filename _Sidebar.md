@@ -8,5 +8,6 @@
 ###[[Using the BristleBot App]]
 &nbsp;&nbsp;&nbsp;**[[Web Control]]**  
 &nbsp;&nbsp;&nbsp;**[[Proximity Sensing]]**
+&nbsp;&nbsp;&nbsp;**[[Autonomous Driving]]**   
 ###[[Advanced Installation]]
 ###[[Glossary]]
