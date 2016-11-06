@@ -7,7 +7,43 @@ To explore this concept we are first going to use it to control the brightness o
 2. Leaving the period shorter than your eye response time (so you can't see the flashing) reduce the on time whilst increasing the off time to ensure that the period remains constant. And observe the brightness of the LED.
 
 ##Motor speed control
-Rather than using delays to create PWM signal for the motor control we will use the in built **analogWrite()** function which implements the same behaviour as we implemented for the LEDs. 
+Rather than using delays to create PWM signal for the motor control we will use the in built **analogWrite()** function which implements the same behaviour as we implemented for the LEDs. In the **ESP8266_MotorControl** code shown below we first define the pins that the two motors are attached to. The **analogWrite** functions are then called only once at startup in the **setup()** function. First the frequency for the PWM signal is set to 400Hz
+``` cpp
+analogWriteFreq(400);
+```
+ and then both motors are set to a power level of 100,
+``` cpp
+analogWrite(RIGHTMOTOR,100);
+```
+
+``` cpp
+//pin assignments
+#define REDLED 16
+
+#define RIGHTMOTOR 15
+#define LEFTMOTOR 5
+
+void setup() {                
+  // initialize the digital pin as an output.
+  pinMode(REDLED, OUTPUT);   
+  pinMode(RIGHTMOTOR, OUTPUT); 
+  pinMode(LEFTMOTOR, OUTPUT); 
+  analogWriteFreq(400);         // Set the pulse frequency of the PWM motor drive signal
+  analogWrite(RIGHTMOTOR,100);  //Set the Right motor power (0-255)
+  analogWrite(LEFTMOTOR,100);   //Set the Left motor power (0-255)
+}
+   
+// the loop routine runs over and over again forever:
+void loop() {
+  // Blink LED
+  digitalWrite(REDLED, LOW);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);               // wait for a second
+  digitalWrite(REDLED, HIGH);    // turn the LED off by making the voltage LOW
+  delay(1000);               // wait for a second
+}
+```
+
+1. Open the ESP8266_MotorControl code **File>Sketchbook>BristleBot>ESP8266_MotorControl
 
 **Task:** Now change the pin to one of the motor pins and observe the behaviour. You can even add another analogWrite command to turn on both motors.
 
