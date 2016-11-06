@@ -7,4 +7,5 @@
 &nbsp;&nbsp;&nbsp;**[[Motor Speed]]**  
 &nbsp;&nbsp;&nbsp;**[[Web Control]]**  
 ###[[Using the BristleBot App]]
+###[[Advanced Installation]]
 ###[[Glossary]]
