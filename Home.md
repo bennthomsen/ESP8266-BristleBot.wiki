@@ -7,16 +7,18 @@ This project was inspired by the ["To make a better Bristlebot"](http://www.inst
 
 BristlesBots even have their own [page on Wikipedia](https://en.wikipedia.org/wiki/Bristlebot)
 
-The first steerable BristleBot that I know of was developed by [BristleBotics](http://www.bristlebotics.com) a company in New Zealand, where I grew up. This BristleBot is able to follow or avoid light using Light dependent resistors to sense light levels. Science Buddies has a so that you can build your own [Light following BristleBot] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Robotics_p012.shtml?from=Blog#background])
+The first steerable BristleBot that I know of was developed by [BristleBotics](http://www.bristlebotics.com) a company in New Zealand, where I grew up. This BristleBot is able to follow or avoid light using Light dependent resistors to sense light levels. Science Buddies has a guide so that you can build your own [Light following BristleBot] (http://www.sciencebuddies.org/science-fair-projects/project_ideas/Robotics_p012.shtml?from=Blog#background])
 
 ##Contents
 [[Getting Started]] How to install the IDE and upload your first program
 
-[[Uploading HTML files]] How to upload the HTML files that the BristleBot serves to connected devices
+[[BristleBot Hardware]] A description of the BristleBot shield and sensors
+ 
+**Programming Exercises** A set of tasks to get you familiar with programming and using the BristleBot
 
 [[Using the BristleBot App]] A guide to interacting with and controlling the BristleBot using the Web App
 
-[[Upgrading to the latest Firmware]] Instructions to download and install the latest versions of the BristleBot Arduino Sketches
+[[Advanced Installation]] Instructions to download and install the latest versions of the BristleBot Arduino Sketches
 
 ##Further Information
 [Using the ESP8266 with the Arduino IDE](https://bennthomsen.wordpress.com/iot/iot-things/esp8266-wifi-soc/esp8266-getting-started-with-arduino-ide/)
