@@ -5,7 +5,7 @@
 
 ##Download and Install Arduino IDE
 1. Download a preconfigured Arduino IDE for your operation system from the [Releases page](https://github.com/bennthomsen/ESP8266-BristleBot/releases/latest). Unzip the downloaded file to a location of your choice. **Note:** Please ensure the directory name of the chosen location is not too long or has spaces. On windows I would advise unzipping the downloaded folder and copying just the **arduino-1.6.12** folder to **C:\**  
-2.To open the IDE double click on the Arduino application.
+2.To open the IDE double click on the Arduino application (On windows **arduino.exe** inside the **arduino-1.6.12** folder.
 
 ##Test Installation
 1. Open the **ESP8266_Blink** sketch in **File>Sketchbook>ESP8266_Blink**
