@@ -1,5 +1,10 @@
 The behaviours window lets you program the behaviour of the BristleBot when it drives autonomously. The program is implemented by defining what the BristleBot should do next, known as an **Activity** given what it is currently doing, known as the **State**, and the current input, known as the **Event**. To fully define the operation it is necessary to do this for all possible **States** and **Events**. This type of program is known as a Finite State Machine, as there is a finite set of things that it can be doing. Fortunate really as defining the next Activity if there were an infinite number of states would be impossible.
 
+Another way of thinking about this kind of behaviour is as follows:  
+When in this **State** if this **Event** happens then do this **Activity** next.
+
+Note in this implementation the Activity and the next state are identical.
+
 ##BristleBot States
 The BristleBot is capable of doing four things:
 
